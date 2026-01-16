@@ -1,4 +1,4 @@
-# Medical Report Simplifier
+# Medical Report Simplifier app
 
 A GenAI-based medical report simplifier application.
 
